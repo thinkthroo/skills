@@ -1,6 +1,6 @@
 # Canopy — Codebase Architecture (Full Reference)
 
-All 35 rules compiled in priority order. Examples use a **Todo app** throughout.
+All rules compiled in priority order. Examples use a **Todo app** throughout.
 
 ---
 

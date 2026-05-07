@@ -18,7 +18,7 @@ metadata:
 # Canopy — Codebase Architecture
 
 A comprehensive architecture guide for production-grade Next.js applications,
-demonstrated through a **Todo app**. Contains 35 rules across 7 categories,
+demonstrated through a **Todo app**. Contains rules across 7 categories,
 prioritised by impact.
 
 > All code examples use `TodoItem`, `createTodo`, `store/todo/`, etc. so the
@@ -138,4 +138,4 @@ Each rule contains:
 
 ## Full Compiled Document
 
-For all 35 rules expanded in one flat document: `AGENTS.md`
+For all rules expanded in one flat document: `AGENTS.md`
